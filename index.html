@@ -3,25 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Oge Onuora · Frontend Developer</title>
-  <meta name="description" content="Ogechukwu Onuora is a frontend developer working with React, Next.js and TypeScript, with a background in UI/UX design.">
+  <title>Ogechukwu Onuora</title>
   <meta name="theme-color" content="#1a1a1c">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
-  <!-- link previews (LinkedIn, WhatsApp, Slack, X, email). Image URLs must be absolute. -->
+  <!-- link previews (LinkedIn, WhatsApp, Slack, X, email): name only. No description tag either, because apps fall back to it -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Ogechukwu Onuora">
-  <meta property="og:title" content="Ogechukwu Onuora · Frontend Developer">
-  <meta property="og:description" content="React, Next.js, TypeScript, HTML, CSS, JavaScript, and UI/UX design for websites and apps">
+  <meta property="og:title" content="Ogechukwu Onuora">
   <meta property="og:url" content="https://subjectiverealityy.github.io/oge/">
-  <meta property="og:image" content="https://subjectiverealityy.github.io/oge/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Ogechukwu Onuora, frontend developer. I code, write and design.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ogechukwu Onuora · Frontend Developer">
-  <meta name="twitter:description" content="React, Next.js, TypeScript, HTML, CSS, JavaScript, and UI/UX design for websites and apps">
-  <meta name="twitter:image" content="https://subjectiverealityy.github.io/oge/og-image.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Ogechukwu Onuora">
   <!-- Figtree from Google Fonts: looks the same on Windows, Mac, iPhone and Android, with a true italic -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,7 +35,7 @@
         <span class="nav__divider" aria-hidden="true">/</span>
         <a href="#work" class="nav__button">Work</a>
         <span class="nav__divider" aria-hidden="true">/</span>
-        <a href="#prototypes" class="nav__button">Design Prototypes</a>
+        <a href="#prototypes" class="nav__button">Prototypes</a>
         <!-- <span class="nav__divider" aria-hidden="true">/</span> -->
         <!-- <a href="#projects" class="nav__button">Projects</a> -->
         <!-- <span class="nav__divider" aria-hidden="true">/</span> -->
@@ -54,7 +45,6 @@
         <span class="nav__divider" aria-hidden="true">/</span> -->
         <!-- <a href="#ai" class="nav__button">AI</a>
         <span class="nav__divider" aria-hidden="true">/</span> -->
-        <!-- <a href="#contact" class="nav__button">Contact</a> -->
       </nav>
     </div>
   </header>
@@ -63,62 +53,35 @@
 
     <!-- intro -->
     <section class="intro__wrapper">
-      <div class="intro__heading">
-        <h1 class="intro__title">
-          Frontend developer
-        </h1>
-        <p class="intro__subtitle">I code, write and design.</p>
-      </div>
+      <h1 class="section__title">Web Development + Design</h1>
       <div class="socials__wrapper">
-        <a href="#skills" class="intro__button--primary" data-skills-open>
+        <div class="socials__group">
+          <a href="https://www.linkedin.com/in/ogechukwu-onuora" class="intro__button--icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+          </a>
+          <a href="https://github.com/subjectiverealityy" class="intro__button--icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+        </div>
+        <p class="intro__email">oge.o.onuora@gmail.com</p>
+        <!-- same CV link as the Resume/CV section -->
+        <a href="https://drive.google.com/file/d/1Fon8KzA-2idErz5cOOOawFX2eZeuwMsk/view?usp=sharing" class="intro__button--primary" target="_blank" rel="noopener noreferrer">
+          <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+          Resume/CV
+        </a>
+        <a href="#skills" class="intro__button" data-skills-open>
           <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
           Skills
         </a>
-        <!-- same CV link as the Resume/CV section -->
-        <a href="https://drive.google.com/file/d/1Fon8KzA-2idErz5cOOOawFX2eZeuwMsk/view?usp=sharing" class="intro__button" target="_blank" rel="noopener noreferrer">
-          <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
-          Resume/CV
-          <i class="fa-solid fa-arrow-up-right-from-square intro__button-icon" aria-hidden="true"></i>
-        </a>
-
-        <a href="https://wa.me/2348064640002" class="intro__button--icon" target="_blank" rel="noopener noreferrer" aria-label="Message me on WhatsApp">
-          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-        </a>
-        <button type="button" class="socials__email" data-copy-email title="Copy email">
-          <span>oge.o.onuora@gmail.com</span>
-          <span class="visually-hidden">(copy email address)</span>
-          <i class="fa-regular fa-copy" aria-hidden="true"></i>
-        </button>
       </div>
     </section>
 
-    <!-- selected work -->
+    <!-- work experience -->
     <section id="work" class="section__wrapper">
-      <h2 class="section__title">Selected Work</h2>
-
-      <!-- ndara -->
-      <article class="work__card">
-        <div class="work__header">
-          <img class="work__logo" src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792863064/ndara2_a9e4ie.png" alt="Ndara.ai logo">
-          <h3 class="work__name">Ndara.ai</h3>
-        </div>
-        <ul class="work__tags" aria-label="Tags">
-          <li class="work__tag">SaaS Dashboard Web App</li>
-          <li class="work__tag">API Integration</li>
-          <li class="work__tag">Software Testing</li>
-        </ul>
-        <div class="work__media">
-          <figure class="work__figure">
-            <div class="media__image">
-              <img
-                src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792887845/ndaranew1_vboci6.png"
-                alt="Landing page for Ndara.ai"
-                loading="lazy" draggable="false"
-              />
-            </div>
-            <figcaption class="media__caption">Landing page</figcaption>
-          </figure>
-          <figure class="work__figure">
+      <h2 class="section__subtitle">Work Experience</h2>
+      <div class="cards__carousel" data-carousel data-carousel-fade data-carousel-item="Role">
+        <div class="carousel__track" tabindex="0" aria-label="Work experience">
+          <article class="media__card education__card media__card--solid">
             <div class="media__image">
               <img
                 src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792895094/ndaranew2_bszuco.png"
@@ -126,111 +89,69 @@
                 loading="lazy" draggable="false"
               />
             </div>
-            <figcaption class="media__caption">Dashboard</figcaption>
-          </figure>
-        </div>
-        <ul class="work__list">
-          <li>Built the web app's frontend codebase from scratch to production, alongside other founding frontend developers.</li>
-          <li>Translated Figma frames into responsive web app routes for a dashboard-style CRM and Inventory Management application.</li>
-          <li>Used Next.js, Tailwind CSS, a shared RTK Query layer for fetching Django API endpoints, Postman and DevTools for inspecting endpoints, Material UI for forms, and icon libraries.</li>
-          <li>Carried out manual QA tests on the web app and mobile app, documented bugs and suggestions in detailed reports, followed up with the relevant parties, and verified fixes.</li>
-        </ul>
-        <p class="work__note">Worked on the landing page, the dashboard overview page and its layout components (sidebar and topbar), and routes for onboarding and user authentication, viewing invoice history and downloading invoice PDFs, setting booking availability and viewing booking logs, updating account information, and more.</p>
-        <button type="button" class="work__toggle" aria-expanded="false" data-card-toggle>
-          <span class="work__toggle-label">Show 4 more</span>
-          <span class="work__toggle-chevron" aria-hidden="true"></span>
-        </button>
-      </article>
-
-      <!-- fronet -->
-      <article class="work__card">
-        <div class="work__header">
-          <img class="work__logo" src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792863063/fronet1_tei7t2.png" alt="Fronet Wireless logo">
-          <h3 class="work__name">Fronet Wireless</h3>
-        </div>
-        <ul class="work__tags" aria-label="Tags">
-          <li class="work__tag">Informational Web App</li>
-          <li class="work__tag">WiFi Captive Portal</li>
-          <li class="work__tag">UI/UX Design</li>
-        </ul>
-        <!-- only publish once Fronet has said yes, and blur any real user data first -->
-        <div class="work__media">
-          <figure class="work__figure">
-            <div class="carousel__wrapper" data-carousel>
-              <div class="carousel__track" tabindex="0" aria-label="Financier web app screenshots">
-                <div class="media__image">
-                  <img
-                    src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792890634/fronetnew1_ul89r3.png"
-                    alt="Financier web app for Fronet Wireless, screen 1"
-                    loading="lazy" draggable="false"
-                  />
-                </div>
-                <div class="media__image">
-                  <img
-                    src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792890634/fronetnew2_o5gys1.png"
-                    alt="Financier web app for Fronet Wireless, screen 2"
-                    loading="lazy" draggable="false"
-                  />
-                </div>
-                <div class="media__image">
-                  <img
-                    src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792890634/fronetnew3_cunzu9.png"
-                    alt="Financier web app for Fronet Wireless, screen 3"
-                    loading="lazy" draggable="false"
-                  />
-                </div>
+            <div class="experience__heading">
+              <img class="work__logo" src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792863064/ndara2_a9e4ie.png" alt="" loading="lazy" draggable="false">
+              <div class="education__item">
+                <h3 class="media__title">Founding Frontend Developer, Software Tester</h3>
+                <p class="media__paragraph">
+                  <!-- to turn this into a link, add href="..." right after <a -->
+                  <a target="_blank" rel="noopener noreferrer">Ndara.ai - CRM and Inventory Management <span class="experience__link-end">Platform<i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i></span></a>
+                </p>
               </div>
-              <button type="button" class="carousel__button--prev" aria-label="Previous image" data-carousel-prev>
-                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
-              </button>
-              <button type="button" class="carousel__button--next" aria-label="Next image" data-carousel-next>
-                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-              </button>
             </div>
-            <div class="carousel__dots" data-carousel-dots></div>
-            <figcaption class="media__caption">Financier web app</figcaption>
-          </figure>
-          <figure class="work__figure">
-            <div class="carousel__wrapper" data-carousel>
-              <div class="carousel__track" tabindex="0" aria-label="WiFi captive portal screenshots">
-                <div class="media__image">
-                  <img
-                    src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792891180/fronetnew4_hcxfhv.png"
-                    alt="Customised WiFi captive portal for Fronet Wireless, screen 1"
-                    loading="lazy" draggable="false"
-                  />
-                </div>
-                <div class="media__image">
-                  <img
-                    src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792891181/fronetnew5_n0nsc1.png"
-                    alt="Customised WiFi captive portal for Fronet Wireless, screen 2"
-                    loading="lazy" draggable="false"
-                  />
-                </div>
+          </article>
+          <article class="media__card education__card media__card--solid">
+            <!-- only publish once Fronet has said yes, and blur any real user data first -->
+            <div class="media__image">
+              <img
+                src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792890634/fronetnew1_ul89r3.png"
+                alt="Financier web app for Fronet Wireless"
+                loading="lazy" draggable="false"
+              />
+            </div>
+            <div class="experience__heading">
+              <img class="work__logo" src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792863063/fronet1_tei7t2.png" alt="" loading="lazy" draggable="false">
+              <div class="education__item">
+                <h3 class="media__title">Frontend Developer, Designer</h3>
+                <p class="media__paragraph">
+                  <!-- to turn this into a link, add href="..." right after <a -->
+                  <a target="_blank" rel="noopener noreferrer">Fronet Wireless - Internet Service <span class="experience__link-end">Provider<i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i></span></a>
+                </p>
               </div>
-              <button type="button" class="carousel__button--prev" aria-label="Previous image" data-carousel-prev>
-                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
-              </button>
-              <button type="button" class="carousel__button--next" aria-label="Next image" data-carousel-next>
-                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-              </button>
             </div>
-            <div class="carousel__dots" data-carousel-dots></div>
-            <figcaption class="media__caption">WiFi captive portal</figcaption>
-          </figure>
+          </article>
+          <article class="media__card education__card media__card--solid">
+            <div class="media__image">
+              <img
+                src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1791687544/95c47e55-8133-49ed-b287-1bf319a25f61.png"
+                alt="Five ed-tech mobile app screens designed in Figma for Zorevia Limited"
+                loading="lazy" draggable="false"
+              />
+            </div>
+            <div class="experience__heading">
+              <img class="work__logo" src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792863062/zorevia2_xuvefq.png" alt="" loading="lazy" draggable="false">
+              <div class="education__item">
+                <h3 class="media__title">Mobile App Designer, Frontend Developer</h3>
+                <p class="media__paragraph">
+                  <!-- to turn this into a link, add href="..." right after <a -->
+                  <a target="_blank" rel="noopener noreferrer">Zorevia - Ed-tech mobile <span class="experience__link-end">app<i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i></span></a>
+                </p>
+              </div>
+            </div>
+          </article>
         </div>
-        <ul class="work__list">
-          <li>Developed a Financier web app for partners to get information on projected returns, WiFi network performance metrics, anonymised subscriber metrics (e.g. internet usage), and more.</li>
-          <li>Digital reports of operational data were provided to inform the app's design. I translated them into a low-fidelity Figma wireframe of a proposed content layout and shared it for review, then used the wireframe as the basis for an interactive UI/UX design prototype that was also reviewed and served as the design base for the web app.</li>
-          <li>Developed a demo application (React frontend, no database) following the approved design. It was presented to prospective users for feedback, and I made updates based on their feedback. API development by the backend developers and API integration is ongoing.</li>
-          <li>Customised their network platform's captive portal (the page that lets users connect to public WiFi).</li>
-        </ul>
-        <p class="work__note">Their network platform allowed custom portal uploads and provided a downloadable template codebase for this which contained code that already connected it to the internet hardware. I researched the parts that should not be altered (to avoid breaking the connection) then updated the UI to match their previous solution which was only customisable via an editor with limited design options. I used the updated UI as a base then added external links, a timed skippable ad, integrated third-party analytics, and more.</p>
-        <button type="button" class="work__toggle" aria-expanded="false" data-card-toggle>
-          <span class="work__toggle-label">Show 4 more</span>
-          <span class="work__toggle-chevron" aria-hidden="true"></span>
-        </button>
-      </article>
+        <div class="cards__controls">
+          <div class="carousel__dots" data-carousel-dots></div>
+          <div class="cards__arrows">
+            <button type="button" class="carousel__button--prev" aria-label="Previous role" data-carousel-prev>
+              <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="carousel__button--next" aria-label="Next role" data-carousel-next>
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- resume (hidden for now). The link is a Google Drive "anyone with the link" PDF
@@ -245,40 +166,6 @@
       </div>
     </section>
     -->
-
-    <!-- additional commercial work -->
-    <section class="section__wrapper">
-      <h2 class="section__title">Additional Work</h2>
-
-      <!-- zorevia -->
-      <article class="work__card">
-        <div class="work__header">
-          <img class="work__logo" src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792863062/zorevia2_xuvefq.png" alt="Zorevia logo">
-          <h3 class="work__name">Zorevia</h3>
-        </div>
-        <ul class="work__tags" aria-label="Tags">
-          <li class="work__tag">Mobile App Design</li>
-          <li class="work__tag">Figma Components</li>
-          <li class="work__tag">Website</li>
-        </ul>
-        <div class="media__image">
-          <img
-            src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1791687544/95c47e55-8133-49ed-b287-1bf319a25f61.png"
-            alt="Five ed-tech mobile app screens designed in Figma for Zorevia Limited"
-            loading="lazy" draggable="false"
-          />
-        </div>
-        <ul class="media__list">
-          <li>Designed 20+ mobile app screens in Figma.</li>
-          <li>Translated a PRD into wireframe sketches on paper with supporting notes, imported screenshots (from an existing ed-tech app and the branding team's documentation) into the Figma canvas to use as design inspiration, then designed screens using reusable styles and components, made iterations based on the team's feedback, and handed over finalised designs to the mobile developer.</li>
-          <li>Designed and developed a waitlist landing page.</li>
-        </ul>
-        <button type="button" class="work__toggle" aria-expanded="false" data-card-toggle>
-          <span class="work__toggle-label">Show 2 more</span>
-          <span class="work__toggle-chevron" aria-hidden="true"></span>
-        </button>
-      </article>
-    </section>
 
     <!-- ui/ux prototypes -->
     <section id="prototypes" class="section__wrapper">
@@ -302,7 +189,7 @@
       </div>
       <div class="cards__carousel" data-carousel data-carousel-fade data-carousel-item="Prototype">
         <div class="carousel__track" tabindex="0" aria-label="UI/UX prototypes">
-          <article class="media__card education__card">
+          <article class="media__card education__card media__card--solid">
             <div class="media__image">
               <img
                 src="images/prototype-income-expenses.webp"
@@ -317,10 +204,10 @@
                   <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
                 </a>
               </h3>
-              <p class="media__paragraph">Ledgerly lets users record income and expenses separately, in ledgers that they can switch between. It is an improvement on <a href="https://subjectiverealityy.github.io/expenses-tracker/" target="_blank" rel="noopener noreferrer">version 1</a> and more closely matches the intended application's behaviour (this UI/UX prototype features intro screens, an interactive walkthrough, simulated user authentication (signup & login); and also supports multiple currencies per ledger, up to 3 linked emails, navigation through past entries, and downloading ledger data for independent analysis). I use this app myself to record real transactions, and I carry out usability tests (where I watch how other people use the application) - these have helped me find new avenues for improvement as I continue to iterate on its design. This prototype will serve as a base for developing the full application.</p>
+              <p class="media__paragraph">Ledgerly lets users record income and expenses separately, in ledgers that they can switch between. This design prototype is meant to closely match the intended application's behaviour because it will serve as a base for developing the full application. This is version 2. You can view version 1 by clicking <a href="https://subjectiverealityy.github.io/expenses-tracker/" target="_blank" rel="noopener noreferrer">this link</a>.</p>
             </div>
           </article>
-          <article class="media__card education__card">
+          <article class="media__card education__card media__card--solid">
             <div class="media__image">
               <img
                 src="images/prototype-outstanding-payments.webp"
@@ -335,10 +222,10 @@
                   <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
                 </a>
               </h3>
-              <p class="media__paragraph">Sellers lose money each time they forget that they are being owed, or each time they forget the contact details of the people they are meant to follow up with. Who Owes Me was designed for business owners that frequently accept pre-orders, part-payments and payments in installments. Users can record completed sales, see which customers still owe them money, and send templated WhatsApp reminders to them.  The aim is to help entrepreneurs like my ex-roommate - she ran a pre-order based business while we were roommates in the university and once shared that there were discrepancies between her predicted revenue and actual revenue with no certainty about where the money was lost.</p>
+              <p class="media__paragraph">Who Owes Me was designed for business owners that frequently accept pre-orders, part-payments and installmental payments. Sellers lose money each time they forget the contact details of the people they are meant to follow up with. Sellers can record completed sales, incomplete sales, sales with tips, and send templated WhatsApp reminders to recover outstanding payments.</p>
             </div>
           </article>
-          <article class="media__card education__card">
+          <article class="media__card education__card media__card--solid">
             <div class="media__image">
               <img
                 src="images/prototype-catalogue.webp"
@@ -353,60 +240,77 @@
                   <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
                 </a>
               </h3>
-              <p class="media__paragraph">An interactive demo that showcases 3 example websites to potential clients of 'Tap&Order' - a business which helps sellers put their offers in a personalised website that lets visitors add items to their cart and send full orders to the seller’s WhatsApp number in a pre-filled message containing the items in their order, quantities, prices, totals and additional information. There have been completely different UI/UX directions for this idea: the first involved editing the website's content in a spreadsheet-like interface, the second and third involved making changes to the website via a separate editing interface, and the <a href="https://subjectiverealityy.github.io/catalogue-builder/" target="_blank" rel="noopener noreferrer">fourth</a> let users edit their website content directly - all four had website previews. I now offer it as a web service via 'Tap&Order'.</p>
+              <p class="media__paragraph">Tap&Order websites let sellers' website visitors browse, add to cart, and place orders that are sent directly to the seller's WhatsApp number. This interactive demo serves as an example for potential clients. There have been 4 previous UX directions for this idea, with versions involving <a href="https://subjectiverealityy.github.io/catalogue-builder/" target="_blank" rel="noopener noreferrer">inline editing</a>, spreadsheet-like editors, and shareable product links.</p>
             </div>
           </article>
         </div>
         <div class="cards__controls">
-          <button type="button" class="carousel__button--prev" aria-label="Previous prototype" data-carousel-prev>
-            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
-          </button>
           <div class="carousel__dots" data-carousel-dots></div>
-          <button type="button" class="carousel__button--next" aria-label="Next prototype" data-carousel-next>
-            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-          </button>
+          <div class="cards__arrows">
+            <button type="button" class="carousel__button--prev" aria-label="Previous prototype" data-carousel-prev>
+              <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="carousel__button--next" aria-label="Next prototype" data-carousel-next>
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- experiments and personal projects -->
+    <!-- image to website -->
     <section id="projects" class="section__wrapper">
-      <!-- image to website -->
-      <div class="project__wrapper">
-        <h2 class="section__subtitle">Image to Website</h2>
-        <div class="project__note">
-          <!-- <h4 class="media__title">App Landing Page</h4> -->
-          <p class="media__paragraph">
-            The UI designers (the team at Frontend Mentor) created this frontend development challenge. I wrote the HTML and CSS for a landing page from scratch from images of its UI design only - and a given root font size of 18px.
-          </p>
-        </div>
-        <ul class="project__list">
-          <li>
-            <a href="https://github.com/subjectiverealityy/app-landing-page" class="project__link" target="_blank" rel="noopener noreferrer">
-              View the 3 reference images and my code
-              <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
-            </a>
-          </li>
-        </ul>
-        <div class="media__grid">
-          <figure class="media__card">
-            <div class="media__video">
-              <video controls controlslist="nodownload" loop playsinline preload="metadata"
-                poster="https://res.cloudinary.com/dp1eobk1g/video/upload/v1791668758/img2site-4_uximsu.jpg"
-                src="https://res.cloudinary.com/dp1eobk1g/video/upload/v1791668758/img2site-4_uximsu.mp4"
-              ></video>
-            </div>
-            <figcaption class="media__caption">Timelapse</figcaption>
-          </figure>
-          <figure class="media__card">
+      <h2 class="section__subtitle">Image to Website</h2>
+      <div class="project__note">
+        <p class="media__paragraph">
+          <a href="https://github.com/subjectiverealityy/app-landing-page" class="project__link" target="_blank" rel="noopener noreferrer">
+            View the 3 reference images and my code
+            <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
+          </a>
+        </p>
+        <p class="media__paragraph">The UI designers (the team at Frontend Mentor) created this frontend development challenge. I wrote the HTML and CSS for a landing page from scratch from images of its UI design only - and a given root font size of 18px.</p>
+      </div>
+      <div class="cards__carousel" data-carousel data-carousel-fade data-carousel-item="Video">
+        <div class="carousel__track" tabindex="0" aria-label="Image to website">
+          <article class="media__card education__card media__card--solid">
             <div class="media__video">
               <video controls controlslist="nodownload" loop playsinline preload="metadata"
                 poster="https://res.cloudinary.com/dp1eobk1g/video/upload/v1791641561/img2site-1_tzzsnh.jpg"
                 src="https://res.cloudinary.com/dp1eobk1g/video/upload/v1791641561/img2site-1_tzzsnh.mp4"
               ></video>
             </div>
-            <figcaption class="media__caption">Result</figcaption>
-          </figure>
+            <div class="education__list">
+              <div class="education__item">
+                <h3 class="media__title">App Landing Page</h3>
+                <p class="media__paragraph">Result</p>
+              </div>
+            </div>
+          </article>
+          <article class="media__card education__card media__card--solid">
+            <div class="media__video">
+              <video controls controlslist="nodownload" loop playsinline preload="metadata"
+                poster="https://res.cloudinary.com/dp1eobk1g/video/upload/v1791668758/img2site-4_uximsu.jpg"
+                src="https://res.cloudinary.com/dp1eobk1g/video/upload/v1791668758/img2site-4_uximsu.mp4"
+              ></video>
+            </div>
+            <div class="education__list">
+              <div class="education__item">
+                <h3 class="media__title">App Landing Page</h3>
+                <p class="media__paragraph">Timelapse</p>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="cards__controls">
+          <div class="carousel__dots" data-carousel-dots></div>
+          <div class="cards__arrows">
+            <button type="button" class="carousel__button--prev" aria-label="Previous video" data-carousel-prev>
+              <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="carousel__button--next" aria-label="Next video" data-carousel-next>
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
         </div>
       </div>
     </section>
@@ -436,90 +340,10 @@
     </section>
     -->
 
-    <!-- work experience -->
-    <section class="section__wrapper">
-      <h2 class="section__title">Work Experience</h2>
-      <div class="cards__carousel" data-carousel data-carousel-fade data-carousel-item="Role">
-        <div class="carousel__track" tabindex="0" aria-label="Work experience">
-          <article class="media__card education__card">
-            <div class="media__image">
-              <img
-                src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792895094/ndaranew2_bszuco.png"
-                alt="Invoices Feature for Ndara.ai"
-                loading="lazy" draggable="false"
-              />
-            </div>
-            <div class="education__list">
-              <div class="education__item">
-                <h3 class="media__title">Founding Frontend Developer, Software Tester</h3>
-                <p class="media__paragraph">Ndara.ai - CRM and Inventory Management Platform</p>
-              </div>
-              <p class="media__paragraph">Used Next.js, Tailwind CSS, RTK Query, Postman and DevTools for inspecting endpoints, Material UI for forms, and icon libraries.</p>
-            </div>
-            <ul class="media__list">
-              <li>Translated Figma screens into functional Next.js webpages.</li>
-              <li>Helped test the mobile app, WhatsApp chatbot integration and web app, identifying bugs, writing reports, and notifying and following up with relevant parties on fixes to make.</li>
-              <li>Suggested changes to the backend team's code and UI team's designs when their work and the work for the frontend or optimal user experience were not in alignment.</li>
-              <li>Integrated Django APIs and utilised different loading and error states for optimal user experience.</li>
-              <li>Met deadlines for presenting completed work during general standups with all the teams.</li>
-            </ul>
-          </article>
-          <article class="media__card education__card">
-            <div class="media__image">
-              <img
-                src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792890634/fronetnew1_ul89r3.png"
-                alt="Financier web app for Fronet Wireless"
-                loading="lazy" draggable="false"
-              />
-            </div>
-            <div class="education__list">
-              <div class="education__item">
-                <h3 class="media__title">Frontend Developer, Designer</h3>
-                <p class="media__paragraph">Fronet Wireless - Internet Service Provider for student hostels and public spaces</p>
-              </div>
-              <p class="media__paragraph">Designed and developed a demo web app for partners to view projected returns and WiFi network performance.</p>
-            </div>
-            <ul class="media__list">
-              <li>Translated PDFs of informational data into an interactive AI-generated design prototype (React with Vite, frontend-only) for user testing, first turning them into a low-fidelity content layout Figma wireframe that the founder approved for development.</li>
-              <li>Contributed to key decisions and helped coordinate task implementation during design and development of collaborative projects.</li>
-              <li>Customised the captive portal that lets users connect to public WiFi (their network platform allowed custom portal uploads and provided a downloadable template codebase for this which contained code that already connected it to the internet hardware).</li>
-              <li>Developed a Financier web app for partners to view projected returns and WiFi network performance data on funded deployments and information on deployments they could fund.</li>
-            </ul>
-          </article>
-          <article class="media__card education__card">
-            <div class="media__image">
-              <img
-                src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1791687544/95c47e55-8133-49ed-b287-1bf319a25f61.png"
-                alt="Five ed-tech mobile app screens designed in Figma for Zorevia Limited"
-                loading="lazy" draggable="false"
-              />
-            </div>
-            <div class="education__list">
-              <div class="education__item">
-                <h3 class="media__title">Mobile App Designer, Frontend Developer</h3>
-                <p class="media__paragraph">Zorevia</p>
-              </div>
-              <p class="media__paragraph">Designed 20+ screens for an ed-tech mobile app in Figma, from paper wireframes to developer handover.</p>
-              <p class="media__paragraph">Designed and developed a waitlist landing page.</p>
-            </div>
-          </article>
-        </div>
-        <div class="cards__controls">
-          <button type="button" class="carousel__button--prev" aria-label="Previous role" data-carousel-prev>
-            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
-          </button>
-          <div class="carousel__dots" data-carousel-dots></div>
-          <button type="button" class="carousel__button--next" aria-label="Next role" data-carousel-next>
-            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-          </button>
-        </div>
-      </div>
-    </section>
-
     <!-- education -->
-    <section class="section__wrapper">
-      <h2 class="section__title">Certificates</h2>
-      <article class="media__card education__card">
+    <section class="section__wrapper section__wrapper--last">
+      <h2 class="section__subtitle">Certificates</h2>
+      <article class="media__card education__card media__card--solid">
         <div class="media__image">
           <img
             src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1791641473/achievement-1_oa3kty.png"
@@ -536,7 +360,7 @@
             <h3 class="media__title">B.Arch - Architecture</h3>
             <p class="media__paragraph">
               Afe Babalola University, Ado-Ekiti<br>
-              Second Class Upper Division ( 4.38 / 5.00 CGPA )
+              2:1 (4.38/5.00 CGPA)
             </p>
           </div>
           <div class="education__item">
@@ -550,7 +374,7 @@
       </article>
     </section>
 
-    <!-- website design -->
+    <!-- website design (hidden until there are better examples)
     <section class="section__wrapper">
       <h2 class="section__title">Website Design</h2>
       <article class="media__card education__card">
@@ -601,33 +425,7 @@
         </div>
       </article>
     </section>
-
-    <!-- links -->
-    <section id="contact" class="section__wrapper section__wrapper--last">
-      <h2 class="section__title">Contact</h2>
-      <div class="socials__wrapper">
-        <a href="https://wa.me/2348064640002" class="intro__button--icon" target="_blank" rel="noopener noreferrer" aria-label="Message me on WhatsApp">
-          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-        </a>
-        <button type="button" class="socials__email" data-copy-email title="Copy email">
-          <span>oge.o.onuora@gmail.com</span>
-          <span class="visually-hidden">(copy email address)</span>
-          <i class="fa-regular fa-copy" aria-hidden="true"></i>
-        </button>
-      </div>
-      <div class="socials__wrapper">
-        <a href="https://www.linkedin.com/in/ogechukwu-onuora" class="intro__button--icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
-          <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-        </a>
-        <a href="https://github.com/subjectiverealityy" class="intro__button--icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
-          <i class="fa-brands fa-github" aria-hidden="true"></i>
-        </a>
-        <!-- TODO: replace with your Contra profile link -->
-        <!-- <a href="https://contra.com/" class="intro__button" target="_blank" rel="noopener noreferrer" aria-label="Contra profile">
-          <span class="socials__contra">CONTRA</span>
-        </a> -->
-      </div>
-    </section>
+    -->
 
   </main>
 
@@ -648,26 +446,28 @@
         <p class="modal__paragraph">HTML, CSS, JavaScript, TypeScript</p>
       </div>
       <div class="modal__group">
-        <h3 class="modal__label">Component-based Tools</h3>
-        <p class="modal__paragraph">Next.js, React, Figma, Framer</p>
+        <h3 class="modal__label">Frameworks and Libraries</h3>
+        <p class="modal__paragraph">React, Next.js, Tailwind CSS</p>
       </div>
       <div class="modal__group">
-        <h3 class="modal__label">Debugging Tools</h3>
-        <p class="modal__paragraph">DevTools and Postman</p>
+        <h3 class="modal__label">Design Tools</h3>
+        <p class="modal__paragraph">Figma, Framer, Claude</p>
+      </div>
+      <div class="modal__group">
+        <h3 class="modal__label">Testing and Debugging</h3>
+        <p class="modal__paragraph">Manual QA, DevTools, Postman</p>
       </div>
       <div class="modal__group">
         <h3 class="modal__label">Deployment</h3>
         <p class="modal__paragraph">GitHub Pages, Netlify, Vercel</p>
       </div>
       <div class="modal__group">
-        <h3 class="modal__label">Git Version Control, GitHub Repository Management</h3>
-      </div>
-      <div class="modal__group">
-        <h3 class="modal__label">Remote Collaboration in Shared Codebases</h3>
+        <h3 class="modal__label">Remote Collaboration in Shared Codebases<br>and Version Control</h3>
+        <p class="modal__paragraph">Git, GitHub</p>
       </div>
       <div class="modal__group">
         <h3 class="modal__label">Other Tools</h3>
-        <p class="modal__paragraph">Tailwind CSS, Cloudinary, VS Code</p>
+        <p class="modal__paragraph">Cloudinary, VS Code, ChatGPT</p>
       </div>
     </div>
   </dialog>

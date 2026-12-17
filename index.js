@@ -122,6 +122,7 @@ copyEmailButtons.forEach((button) => {
   const originalText = label.textContent;
 
   button.addEventListener("click", async () => {
+    button.style.minWidth = `${button.offsetWidth}px`; // so it doesn't shrink while it says "Copied"
     try {
       await navigator.clipboard.writeText(EMAIL);
       label.textContent = "Copied";
@@ -133,6 +134,7 @@ copyEmailButtons.forEach((button) => {
 
     setTimeout(() => {
       label.textContent = originalText;
+      button.style.minWidth = "";
       copyStatus.textContent = ""; // cleared so copying again is announced again
       button.classList.remove("is-copied");
     }, 2000);
@@ -159,7 +161,7 @@ cardToggles.forEach((button) => {
 
 
 
-// carousels (images, prototypes, work experience): previous/next buttons and dots
+// carousels (work experience, prototypes, image to website): previous/next buttons and dots
 
 const FADE_OUT_MS = 120; // same as .is-switching in index.css
 
@@ -218,6 +220,10 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
     nextButton.disabled = index === slides.length - 1;
     dots.forEach((dot, dotIndex) => {
       dot.setAttribute("aria-current", String(dotIndex === index));
+    });
+    // stop videos on the slides that aren't showing
+    Array.from(slides).forEach((slide, slideIndex) => {
+      if (slideIndex !== index) slide.querySelectorAll("video").forEach((video) => video.pause());
     });
   }
 
