@@ -159,30 +159,9 @@ cardToggles.forEach((button) => {
 
 
 
-// UI/UX prototype descriptions: caret buttons, one open at a time (the first starts open in the HTML)
-// (screen readers hear "Read more about …" and whether it is expanded; the caret turns via CSS)
+// carousels (images, prototypes, work experience): previous/next buttons and dots
 
-const projectToggles = document.querySelectorAll("[data-project-toggle]");
-
-function setProjectOpen(button, open) {
-  button.setAttribute("aria-expanded", String(open));
-  document.getElementById(button.getAttribute("aria-controls")).classList.toggle("is-open", open);
-}
-
-projectToggles.forEach((button) => {
-  button.addEventListener("click", () => {
-    const opening = button.getAttribute("aria-expanded") !== "true";
-    projectToggles.forEach((other) => {
-      if (other !== button) setProjectOpen(other, false);
-    });
-    setProjectOpen(button, opening);
-  });
-});
-
-
-
-
-// image carousels: previous/next buttons and dots
+const FADE_OUT_MS = 120; // same as .is-switching in index.css
 
 document.querySelectorAll("[data-carousel]").forEach((carousel) => {
   const track = carousel.querySelector(".carousel__track");
@@ -190,23 +169,44 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
   const previousButton = carousel.querySelector("[data-carousel-prev]");
   const nextButton = carousel.querySelector("[data-carousel-next]");
   const dotsWrapper = carousel.parentElement.querySelector("[data-carousel-dots]");
+  const itemName = carousel.dataset.carouselItem ?? "Image"; // what the dots are called for screen readers
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  const currentIndex = () => Math.round(track.scrollLeft / track.clientWidth);
+  const fades = "carouselFade" in carousel.dataset && !reduceMotion; // fade between slides instead of sliding
+  let fadeTimer;
+  let fadeTarget = null; // the slide being faded to, so quick clicks still count
+
+  const currentIndex = () => fadeTarget ?? Math.round(track.scrollLeft / track.clientWidth);
+
+  function fadeTo(index) {
+    fadeTarget = Math.min(Math.max(index, 0), slides.length - 1);
+    update();
+    track.classList.add("is-switching");
+    clearTimeout(fadeTimer);
+    fadeTimer = setTimeout(() => {
+      track.scrollTo({ left: fadeTarget * track.clientWidth, behavior: "instant" });
+      fadeTarget = null;
+      track.classList.remove("is-switching");
+    }, FADE_OUT_MS);
+  }
 
   function goTo(index) {
+    if (fades) {
+      fadeTo(index);
+      return;
+    }
     track.scrollTo({
       left: index * track.clientWidth,
       behavior: reduceMotion ? "auto" : "smooth",
     });
   }
 
-  // one dot per image
+  // one dot per slide
   const dots = Array.from(slides, (slide, index) => {
     const dot = document.createElement("button");
     dot.type = "button";
     dot.className = "carousel__dot";
-    dot.setAttribute("aria-label", `Image ${index + 1} of ${slides.length}`);
+    dot.setAttribute("aria-label", `${itemName} ${index + 1} of ${slides.length}`);
     dot.addEventListener("click", () => goTo(index));
     dotsWrapper.append(dot);
     return dot;

@@ -280,34 +280,9 @@
       </article>
     </section>
 
-    <!-- websites -->
-    <section class="section__wrapper">
-      <h2 class="section__title">Websites</h2>
-      <div class="media__grid">
-        <figure class="media__card">
-          <div class="media__video">
-            <video controls controlslist="nodownload" loop playsinline preload="metadata"
-              poster="https://res.cloudinary.com/dp1eobk1g/video/upload/v1791641464/aidev-1_mkcsxy.jpg"
-              src="https://res.cloudinary.com/dp1eobk1g/video/upload/v1791641464/aidev-1_mkcsxy.mp4"
-            ></video>
-          </div>
-          <figcaption class="media__caption">Fronet landing page</figcaption>
-        </figure>
-        <figure class="media__card">
-          <div class="media__video">
-            <video controls controlslist="nodownload" loop playsinline preload="metadata"
-              poster="https://res.cloudinary.com/dp1eobk1g/video/upload/v1791641568/aidev-2_sredzl.jpg"
-              src="https://res.cloudinary.com/dp1eobk1g/video/upload/v1791641568/aidev-2_sredzl.mp4"
-            ></video>
-          </div>
-          <figcaption class="media__caption">Zorevia waitlist page</figcaption>
-        </figure>
-      </div>
-    </section>
-
     <!-- ui/ux prototypes -->
     <section id="prototypes" class="section__wrapper">
-      <h2 class="section__title">UI/UX Prototypes</h2>
+      <h2 class="section__subtitle">UI/UX Prototypes</h2>
       <div class="project__note">
         <p class="media__paragraph">
           These kinds of interactive design prototypes are built to refine how an app or a new feature could look and function. They can be shared to gauge interest (market validation) or used as design references by developers.
@@ -325,71 +300,80 @@
           <!-- I also use AI in my design workflow. These interactive prototypes help founders and product teams visualise applications before deciding whether to build them (development costs are a big deal). These prototypes can be used to refine an application's design (especially in the area of user experience design) can be used in anything from testing with potential users to using in marketing to market validation. -->
         </p>
       </div>
-      <ul class="project__list">
-        <li>
-          <!-- published prototype link -->
-          <div class="project__heading">
-            <button type="button" class="project__toggle" aria-expanded="true" aria-controls="prototype-tracker" data-project-toggle>
-              <span class="project__toggle-chevron" aria-hidden="true"></span>
-              <span class="visually-hidden">Read more about Income and Expenses Tracker</span>
-            </button>
-            <a href="https://subjectiverealityy.github.io/tracker-app/" class="project__link" target="_blank" rel="noopener noreferrer">
-              Income and Expenses Tracker
-              <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
-            </a>
-          </div>
-          <div class="project__details is-open" id="prototype-tracker">
-            <div class="project__details-inner">
-              <p class="project__description">Ledgerly lets users record income and expenses separately, in ledgers that they can switch between. It is an improvement on <a href="https://subjectiverealityy.github.io/expenses-tracker/" target="_blank" rel="noopener noreferrer">version 1</a> and more closely matches the intended application's behaviour (this UI/UX prototype features intro screens, an interactive walkthrough, simulated user authentication (signup & login); and also supports multiple currencies per ledger, up to 3 linked emails, navigation through past entries, and downloading ledger data for independent analysis). I use this app myself to record real transactions, and I carry out usability tests (where I watch how other people use the application) - these have helped me find new avenues for improvement as I continue to iterate on its design. This prototype will serve as a base for developing the full application.</p>
+      <div class="cards__carousel" data-carousel data-carousel-fade data-carousel-item="Prototype">
+        <div class="carousel__track" tabindex="0" aria-label="UI/UX prototypes">
+          <article class="media__card education__card">
+            <div class="media__image">
+              <img
+                src="images/prototype-income-expenses.webp"
+                alt="Ledger screen of the Income and Expenses Tracker prototype, with sample entries"
+                loading="lazy" draggable="false"
+              />
             </div>
-          </div>
-        </li>
-        <li>
-          <!-- published prototype link -->
-          <div class="project__heading">
-            <button type="button" class="project__toggle" aria-expanded="false" aria-controls="prototype-who-owes-me" data-project-toggle>
-              <span class="project__toggle-chevron" aria-hidden="true"></span>
-              <span class="visually-hidden">Read more about Outstanding Payments Tracker</span>
-            </button>
-            <a href="https://subjectiverealityy.github.io/outstanding-payments-tracker/" class="project__link" target="_blank" rel="noopener noreferrer">
-              Outstanding Payments Tracker
-              <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
-            </a>
-          </div>
-          <div class="project__details" id="prototype-who-owes-me">
-            <div class="project__details-inner">
-              <p class="project__description">Sellers lose money each time they forget that they are being owed, or each time they forget the contact details of the people they are meant to follow up with. Who Owes Me was designed for business owners that frequently accept pre-orders, part-payments and payments in installments. Users can record completed sales, see which customers still owe them money, and send templated WhatsApp reminders to them.  The aim is to help entrepreneurs like my ex-roommate - she ran a pre-order based business while we were roommates in the university and once shared that there were discrepancies between her predicted revenue and actual revenue with no certainty about where the money was lost.</p>
+            <div class="education__list">
+              <h3 class="media__title">
+                <a href="https://subjectiverealityy.github.io/tracker-app/" class="project__link" target="_blank" rel="noopener noreferrer">
+                  Income and Expenses Tracker
+                  <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
+                </a>
+              </h3>
+              <p class="media__paragraph">Ledgerly lets users record income and expenses separately, in ledgers that they can switch between. It is an improvement on <a href="https://subjectiverealityy.github.io/expenses-tracker/" target="_blank" rel="noopener noreferrer">version 1</a> and more closely matches the intended application's behaviour (this UI/UX prototype features intro screens, an interactive walkthrough, simulated user authentication (signup & login); and also supports multiple currencies per ledger, up to 3 linked emails, navigation through past entries, and downloading ledger data for independent analysis). I use this app myself to record real transactions, and I carry out usability tests (where I watch how other people use the application) - these have helped me find new avenues for improvement as I continue to iterate on its design. This prototype will serve as a base for developing the full application.</p>
             </div>
-          </div>
-        </li>
-        <li>
-          <!-- published prototype link -->
-          <div class="project__heading">
-            <button type="button" class="project__toggle" aria-expanded="false" aria-controls="prototype-catalogue" data-project-toggle>
-              <span class="project__toggle-chevron" aria-hidden="true"></span>
-              <span class="visually-hidden">Read more about Catalogue Website Demo</span>
-            </button>
-            <a href="https://tapandorder-co.github.io/examples/" class="project__link" target="_blank" rel="noopener noreferrer">
-              Catalogue Website Demo
-              <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
-            </a>
-          </div>
-          <div class="project__details" id="prototype-catalogue">
-            <div class="project__details-inner">
-              <p class="project__description">An interactive demo that showcases 3 example websites to potential clients of 'Tap&Order' - a business which helps sellers put their offers in a personalised website that lets visitors add items to their cart and send full orders to the seller’s WhatsApp number in a pre-filled message containing the items in their order, quantities, prices, totals and additional information. There have been completely different UI/UX directions for this idea: the first involved editing the website's content in a spreadsheet-like interface, the second and third involved making changes to the website via a separate editing interface, and the <a href="https://subjectiverealityy.github.io/catalogue-builder/" target="_blank" rel="noopener noreferrer">fourth</a> let users edit their website content directly - all four had website previews. I now offer it as a web service via 'Tap&Order'.</p>
+          </article>
+          <article class="media__card education__card">
+            <div class="media__image">
+              <img
+                src="images/prototype-outstanding-payments.webp"
+                alt="Home screen of the Who Owes Me prototype, with sample customers"
+                loading="lazy" draggable="false"
+              />
             </div>
-          </div>
-        </li>
-      </ul>
+            <div class="education__list">
+              <h3 class="media__title">
+                <a href="https://subjectiverealityy.github.io/outstanding-payments-tracker/" class="project__link" target="_blank" rel="noopener noreferrer">
+                  Outstanding Payments Tracker
+                  <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
+                </a>
+              </h3>
+              <p class="media__paragraph">Sellers lose money each time they forget that they are being owed, or each time they forget the contact details of the people they are meant to follow up with. Who Owes Me was designed for business owners that frequently accept pre-orders, part-payments and payments in installments. Users can record completed sales, see which customers still owe them money, and send templated WhatsApp reminders to them.  The aim is to help entrepreneurs like my ex-roommate - she ran a pre-order based business while we were roommates in the university and once shared that there were discrepancies between her predicted revenue and actual revenue with no certainty about where the money was lost.</p>
+            </div>
+          </article>
+          <article class="media__card education__card">
+            <div class="media__image">
+              <img
+                src="images/prototype-catalogue.webp"
+                alt="Example food menu website from the Catalogue Website Demo"
+                loading="lazy" draggable="false"
+              />
+            </div>
+            <div class="education__list">
+              <h3 class="media__title">
+                <a href="https://tapandorder-co.github.io/examples/" class="project__link" target="_blank" rel="noopener noreferrer">
+                  Catalogue Website Demo
+                  <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
+                </a>
+              </h3>
+              <p class="media__paragraph">An interactive demo that showcases 3 example websites to potential clients of 'Tap&Order' - a business which helps sellers put their offers in a personalised website that lets visitors add items to their cart and send full orders to the seller’s WhatsApp number in a pre-filled message containing the items in their order, quantities, prices, totals and additional information. There have been completely different UI/UX directions for this idea: the first involved editing the website's content in a spreadsheet-like interface, the second and third involved making changes to the website via a separate editing interface, and the <a href="https://subjectiverealityy.github.io/catalogue-builder/" target="_blank" rel="noopener noreferrer">fourth</a> let users edit their website content directly - all four had website previews. I now offer it as a web service via 'Tap&Order'.</p>
+            </div>
+          </article>
+        </div>
+        <div class="cards__controls">
+          <button type="button" class="carousel__button--prev" aria-label="Previous prototype" data-carousel-prev>
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+          </button>
+          <div class="carousel__dots" data-carousel-dots></div>
+          <button type="button" class="carousel__button--next" aria-label="Next prototype" data-carousel-next>
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
     </section>
 
     <!-- experiments and personal projects -->
     <section id="projects" class="section__wrapper">
-      <h2 class="section__title">Experiments and Personal Projects</h2>
-
       <!-- image to website -->
       <div class="project__wrapper">
-        <h3 class="section__subtitle">Image to Website</h3>
+        <h2 class="section__subtitle">Image to Website</h2>
         <div class="project__note">
           <!-- <h4 class="media__title">App Landing Page</h4> -->
           <p class="media__paragraph">
@@ -425,38 +409,6 @@
           </figure>
         </div>
       </div>
-
-      <!-- figma -->
-      <div class="media__grid">
-        <div class="project__wrapper">
-          <h3 class="section__subtitle">Figma Design Replication</h3>
-          <article class="media__card">
-            <div class="media__image">
-              <img
-                src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1791641464/figma-2_js4mjv.png"
-                alt="Finance dashboard UI replicated in Figma by Ogechukwu Onuora"
-                loading="lazy" draggable="false"
-              />
-            </div>
-            <h4 class="media__title">Finance Dashboard</h4>
-            <p class="media__paragraph">Designed by David Emulo</p>
-          </article>
-        </div>
-        <div class="project__wrapper">
-          <h3 class="section__subtitle">Figma Design</h3>
-          <article class="media__card">
-            <div class="media__image">
-              <img
-                src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1791641223/figma-1_webxes.jpg"
-                alt="Currency converter UI designed in Figma by Ogechukwu Onuora"
-                loading="lazy" draggable="false"
-              />
-            </div>
-            <h4 class="media__title">Currency Converter</h4>
-            <p class="media__paragraph">For a capstone project in a frontend development course</p>
-          </article>
-        </div>
-      </div>
     </section>
 
     <!-- how I use AI (hidden for now)
@@ -483,6 +435,86 @@
       </div>
     </section>
     -->
+
+    <!-- work experience -->
+    <section class="section__wrapper">
+      <h2 class="section__title">Work Experience</h2>
+      <div class="cards__carousel" data-carousel data-carousel-fade data-carousel-item="Role">
+        <div class="carousel__track" tabindex="0" aria-label="Work experience">
+          <article class="media__card education__card">
+            <div class="media__image">
+              <img
+                src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792895094/ndaranew2_bszuco.png"
+                alt="Invoices Feature for Ndara.ai"
+                loading="lazy" draggable="false"
+              />
+            </div>
+            <div class="education__list">
+              <div class="education__item">
+                <h3 class="media__title">Founding Frontend Developer, Software Tester</h3>
+                <p class="media__paragraph">Ndara.ai - CRM and Inventory Management Platform</p>
+              </div>
+              <p class="media__paragraph">Used Next.js, Tailwind CSS, RTK Query, Postman and DevTools for inspecting endpoints, Material UI for forms, and icon libraries.</p>
+            </div>
+            <ul class="media__list">
+              <li>Translated Figma screens into functional Next.js webpages.</li>
+              <li>Helped test the mobile app, WhatsApp chatbot integration and web app, identifying bugs, writing reports, and notifying and following up with relevant parties on fixes to make.</li>
+              <li>Suggested changes to the backend team's code and UI team's designs when their work and the work for the frontend or optimal user experience were not in alignment.</li>
+              <li>Integrated Django APIs and utilised different loading and error states for optimal user experience.</li>
+              <li>Met deadlines for presenting completed work during general standups with all the teams.</li>
+            </ul>
+          </article>
+          <article class="media__card education__card">
+            <div class="media__image">
+              <img
+                src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792890634/fronetnew1_ul89r3.png"
+                alt="Financier web app for Fronet Wireless"
+                loading="lazy" draggable="false"
+              />
+            </div>
+            <div class="education__list">
+              <div class="education__item">
+                <h3 class="media__title">Frontend Developer, Designer</h3>
+                <p class="media__paragraph">Fronet Wireless - Internet Service Provider for student hostels and public spaces</p>
+              </div>
+              <p class="media__paragraph">Designed and developed a demo web app for partners to view projected returns and WiFi network performance.</p>
+            </div>
+            <ul class="media__list">
+              <li>Translated PDFs of informational data into an interactive AI-generated design prototype (React with Vite, frontend-only) for user testing, first turning them into a low-fidelity content layout Figma wireframe that the founder approved for development.</li>
+              <li>Contributed to key decisions and helped coordinate task implementation during design and development of collaborative projects.</li>
+              <li>Customised the captive portal that lets users connect to public WiFi (their network platform allowed custom portal uploads and provided a downloadable template codebase for this which contained code that already connected it to the internet hardware).</li>
+              <li>Developed a Financier web app for partners to view projected returns and WiFi network performance data on funded deployments and information on deployments they could fund.</li>
+            </ul>
+          </article>
+          <article class="media__card education__card">
+            <div class="media__image">
+              <img
+                src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1791687544/95c47e55-8133-49ed-b287-1bf319a25f61.png"
+                alt="Five ed-tech mobile app screens designed in Figma for Zorevia Limited"
+                loading="lazy" draggable="false"
+              />
+            </div>
+            <div class="education__list">
+              <div class="education__item">
+                <h3 class="media__title">Mobile App Designer, Frontend Developer</h3>
+                <p class="media__paragraph">Zorevia</p>
+              </div>
+              <p class="media__paragraph">Designed 20+ screens for an ed-tech mobile app in Figma, from paper wireframes to developer handover.</p>
+              <p class="media__paragraph">Designed and developed a waitlist landing page.</p>
+            </div>
+          </article>
+        </div>
+        <div class="cards__controls">
+          <button type="button" class="carousel__button--prev" aria-label="Previous role" data-carousel-prev>
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+          </button>
+          <div class="carousel__dots" data-carousel-dots></div>
+          <button type="button" class="carousel__button--next" aria-label="Next role" data-carousel-next>
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </section>
 
     <!-- education -->
     <section class="section__wrapper">
@@ -513,6 +545,58 @@
               WeTech x NexaScale Hackathon<br>
               at AI UniPod, UNILAG (University of Lagos)
             </p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- website design -->
+    <section class="section__wrapper">
+      <h2 class="section__title">Website Design</h2>
+      <article class="media__card education__card">
+        <div class="media__video">
+          <video controls controlslist="nodownload" loop playsinline preload="metadata"
+            poster="https://res.cloudinary.com/dp1eobk1g/video/upload/v1791641464/aidev-1_mkcsxy.jpg"
+            src="https://res.cloudinary.com/dp1eobk1g/video/upload/v1791641464/aidev-1_mkcsxy.mp4"
+          ></video>
+        </div>
+        <div class="education__list">
+          <p class="media__paragraph">Some of the websites I have built:</p>
+          <div class="education__item">
+            <h3 class="media__title">
+              <a href="https://subjectiverealityy.github.io/site-fronet-financier/" class="project__link" target="_blank" rel="noopener noreferrer">
+                Fronet
+                <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
+              </a>
+            </h3>
+            <p class="media__paragraph">Landing page for financing partners</p>
+          </div>
+          <div class="education__item">
+            <h3 class="media__title">
+              <a href="https://subjectiverealityy.github.io/landing-page/" class="project__link" target="_blank" rel="noopener noreferrer">
+                Zorevia
+                <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
+              </a>
+            </h3>
+            <p class="media__paragraph">Waitlist page for an ed-tech app</p>
+          </div>
+          <div class="education__item">
+            <h3 class="media__title">
+              <a href="https://subjectiverealityy.github.io/joshua-amadi/" class="project__link" target="_blank" rel="noopener noreferrer">
+                Joshua Amadi
+                <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
+              </a>
+            </h3>
+            <p class="media__paragraph">Personal website for a forex trader</p>
+          </div>
+          <div class="education__item">
+            <h3 class="media__title">
+              <a href="https://subjectiverealityy.github.io/local-teas-website/" class="project__link" target="_blank" rel="noopener noreferrer">
+                Local Teas
+                <i class="fa-solid fa-arrow-up-right-from-square project__link-icon" aria-hidden="true"></i>
+              </a>
+            </h3>
+            <p class="media__paragraph">The first multi-page website I designed and built</p>
           </div>
         </div>
       </article>
