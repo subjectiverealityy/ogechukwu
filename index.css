@@ -286,6 +286,21 @@ img, video {
   color: #e5e7eb;
 }
 
+/* title and tagline sit closer together than the rest of the hero */
+.intro__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* same look as the intro text under the section headings */
+.intro__tagline {
+  max-width: 760px;
+  color: #d4d6dc;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
 .socials__wrapper {
   display: flex;
   align-items: center;
@@ -303,12 +318,30 @@ img, video {
   gap: 10px;
 }
 
+/* smaller than the other icon buttons */
+.socials__group .intro__button--icon {
+  width: 36px;
+  min-height: 36px;
+  position: relative;
+  font-size: 1.05rem; /* icon size */
+  border-radius: 10px;
+}
+
+/* invisible edge that keeps them easy to tap: 44px in total */
+.socials__group .intro__button--icon::after {
+  content: "";
+  position: absolute;
+  inset: -5px; /* 4px past the button's 1px border */
+}
+
+/* same lettering as .section__subtitle */
 .intro__email {
   margin: 6px 0;
   color: #a1a1aa;
-  font-size: 0.92rem;
+  font-size: 0.8rem;
   font-weight: 500;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .socials__email {
@@ -374,6 +407,16 @@ img, video {
   padding: 32px 0; /* 64px between sections */
 }
 
+/* 16px to the content below: the same space as between the hero email and its buttons */
+.section__wrapper > .section__subtitle {
+  margin-bottom: -4px; /* takes the section's 20px gap down to 16px */
+}
+
+/* text has extra room above its first line (line height), so it sits 6px closer to match the cards */
+.section__wrapper > .section__subtitle + .project__note {
+  margin-top: -6px;
+}
+
 .section__wrapper--last {
   padding-bottom: 80px;
 }
@@ -384,6 +427,26 @@ img, video {
   font-weight: 300; /* Segoe UI Light on Windows */
   line-height: 1.3;
   letter-spacing: 0;
+}
+
+/* the page's main heading: clearly bigger than the name in the header (20px) */
+.intro__wrapper .section__title {
+  font-size: 2rem;
+  line-height: 1.2;
+  text-wrap: balance; /* if it wraps on a phone, the two lines come out about even */
+}
+
+@media (max-width: 560px) {
+  .intro__wrapper .section__title {
+    font-size: 1.75rem;
+  }
+}
+
+/* the smallest phones: keeps it to two lines */
+@media (max-width: 340px) {
+  .intro__wrapper .section__title {
+    font-size: 1.5rem;
+  }
 }
 
 .section__subtitle {
@@ -684,11 +747,10 @@ img, video {
 }
 /* ** */
 
-/* links that don't have an address yet look like normal text */
-.media__paragraph a:not([href]) {
-  color: inherit;
-  font-weight: inherit;
-  border-bottom: none;
+/* links that don't have an address yet look like the others, but don't react to hover */
+.media__paragraph a:not([href]):hover {
+  color: #e5e7eb;
+  border-color: rgba(255, 255, 255, 0.35);
 }
 
 /* keeps the icon beside the last word when the line wraps */
@@ -1004,6 +1066,18 @@ img, video {
   flex-shrink: 0;
 }
 
+/* where the role was based and when: quieter than the company line */
+.experience__location, .experience__dates {
+  color: #a1a1aa;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* dates sit as close under the location as the location sits under the company link */
+.experience__dates {
+  margin-top: -3px;
+}
+
 .experience__heading .education__item {
   min-width: 0;
 }
@@ -1049,6 +1123,21 @@ img, video {
   height: 100%;
   min-height: 0;
   object-fit: contain; /* shows each screenshot whole */
+}
+
+/* phone screenshots, side by side in the same frame */
+.cards__carousel .media__image--screens {
+  grid-template: minmax(0, 1fr) / repeat(4, minmax(0, 1fr));
+  gap: 2.5%;
+  align-items: center;
+  padding: 0 2.5%;
+}
+
+.cards__carousel .media__image--screens img {
+  height: auto;
+  aspect-ratio: 402 / 752;
+  object-fit: cover;
+  border-radius: 8px;
 }
 
 /* videos get a steady frame too, so the card doesn't jump while they load */
