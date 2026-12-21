@@ -1078,6 +1078,14 @@ img, video {
   margin-top: -3px;
 }
 
+/* what was built and with which tools */
+.experience__summary {
+  margin-top: 8px;
+  color: #d4d6dc;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
 .experience__heading .education__item {
   min-width: 0;
 }
