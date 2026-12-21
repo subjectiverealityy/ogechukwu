@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The League - Ogechukwu Onuora</title>
+  <meta name="theme-color" content="#1a1a1c">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+
+  <header class="page__header">
+    <div class="page__header-inner">
+      <a href="./" class="page__name">Ogechukwu Onuora</a>
+      <a href="./" class="page__back">Back to portfolio</a>
+    </div>
+  </header>
+
+  <main class="page__main">
+
+    <section class="page__intro">
+      <p class="page__label">Work Experience</p>
+      <div class="page__role">
+        <img class="page__logo" src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1797716052/theleaguelogo_j3gguk.jpg" alt="The League logo">
+        <div class="page__role-text">
+          <h1 class="page__title">The League</h1>
+          <p class="page__heading">Founding Frontend Developer</p>
+          <p class="page__meta">Remote, Part-time - Texas, United States<br>Jul 2026 - Present</p>
+          <!-- to add the website, put it here: <p class="page__meta"><a href="..." target="_blank" rel="noopener noreferrer">...</a></p> -->
+        </div>
+      </div>
+      <figure class="page__figure">
+        <img src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1797793397/theleagueroomspage_ufjx3g.png" alt="Rooms page of The League, where members join rooms to learn and share with the community">
+        <figcaption class="page__caption">The Rooms page, where members join rooms to learn, share and grow with the community.</figcaption>
+      </figure>
+      <p class="page__text">The League is a community platform for creatives. We are a two-person development team: my colleague is a full-stack developer who builds the backend and sends detailed API documentation for every new set of endpoints, and I build the frontend from the founder's UI designs. We work feature by feature, and I connect each new screen to its endpoints as they're ready.</p>
+    </section>
+
+    <section class="page__section">
+      <h2 class="page__label">What we're building</h2>
+      <ul class="page__list">
+        <li>Sign-in, including Google sign-in, and onboarding</li>
+        <li>An application process and a waitlist, with application review where admins can review and decide on applications (accept, reject, waitlist)</li>
+        <li>Admin, moderator and member roles, with their own sidebars and screens for admins and moderators</li>
+        <li>Free and paid membership tiers</li>
+        <li>Rooms that members join and post in</li>
+        <li>Real-time notifications</li>
+        <li>Moderation tools: users with the right permissions can flag posts for review and take them off the feed, give authors a time limit to update and resubmit, and delete posts permanently</li>
+      </ul>
+      <p class="page__text">So far, the landing page, the application page, the dashboard homepage, application review, room creation, real-time notifications and parts of the moderation flow are in place.</p>
+    </section>
+
+    <section class="page__section">
+      <h2 class="page__label">Tools</h2>
+      <h3 class="page__subheading">Frontend (my part)</h3>
+      <ul class="page__tags" aria-label="Frontend tools">
+        <li>Next.js</li>
+        <li>React</li>
+        <li>TypeScript</li>
+        <li>Tailwind CSS</li>
+        <li>shadcn/ui</li>
+        <li>Phosphor Icons</li>
+        <li>Socket.IO</li>
+        <li>ESLint</li>
+        <li>Playwright</li>
+      </ul>
+      <h3 class="page__subheading">Backend</h3>
+      <ul class="page__tags" aria-label="Backend tools">
+        <li>Node.js</li>
+        <li>Express</li>
+        <li>TypeScript</li>
+        <li>Socket.IO</li>
+        <li>Redis</li>
+        <li>PostgreSQL</li>
+        <li>Prisma</li>
+        <li>Zod</li>
+        <li>Vitest</li>
+        <li>Supertest</li>
+        <li>Docker</li>
+      </ul>
+      <p class="page__text page__text--quiet">The backend also handles security and email: JWTs, argon2 password hashing, cookies, Helmet, CORS, Resend for email and Pino for logging, with a PostgreSQL database in Docker for tests.</p>
+    </section>
+
+    <footer class="page__footer">
+      <p class="page__label">More</p>
+      <ul class="page__links">
+        <li><a href="the-league.html" aria-current="page">The League</a></li>
+        <li><a href="fronet.html">Fronet Wireless</a></li>
+        <li><a href="ndara.html">Ndara.ai</a></li>
+        <li><a href="zorevia.html">Zorevia</a></li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
+    </footer>
+
+  </main>
+
+</body>
+</html>

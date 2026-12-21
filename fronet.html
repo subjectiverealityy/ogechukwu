@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fronet Wireless - Ogechukwu Onuora</title>
+  <meta name="theme-color" content="#1a1a1c">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+
+  <header class="page__header">
+    <div class="page__header-inner">
+      <a href="./" class="page__name">Ogechukwu Onuora</a>
+      <a href="./" class="page__back">Back to portfolio</a>
+    </div>
+  </header>
+
+  <main class="page__main">
+
+    <section class="page__intro">
+      <p class="page__label">Work Experience</p>
+      <div class="page__role">
+        <img class="page__logo" src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792863063/fronet1_tei7t2.png" alt="Fronet Wireless logo">
+        <div class="page__role-text">
+          <h1 class="page__title">Fronet Wireless</h1>
+          <p class="page__heading">Frontend Developer, Designer</p>
+          <p class="page__meta">Remote, Part-time - Osun, Nigeria<br>May 2026 - Present</p>
+          <p class="page__meta"><a href="https://fronet.com.ng/" target="_blank" rel="noopener noreferrer">fronet.com.ng</a></p>
+        </div>
+      </div>
+      <figure class="page__figure">
+        <img src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792890634/fronetnew1_ul89r3.png" alt="Sign-in screen of the Fronet financier web app">
+        <figcaption class="page__caption">Sign-in screen of the financier web app.</figcaption>
+      </figure>
+      <p class="page__text">Fronet Wireless is an internet service provider bringing affordable, unlimited internet to people in Africa, growing from Wi-Fi in student hostels to Wi-Fi in rural areas. I design and build the company's web products: an app for the people who fund its Wi-Fi deployments, an internal dashboard, its Wi-Fi sign-in page, landing pages and a design prototype.</p>
+    </section>
+
+    <section class="page__section">
+      <h2 class="page__label">Projects</h2>
+
+      <article class="page__card">
+        <h3 class="page__heading">Financier web app</h3>
+        <p class="page__text">Financiers fund Fronet's Wi-Fi deployments and earn returns from them. The app lets them:</p>
+        <ul class="page__list">
+          <li>Sign in and see how the Wi-Fi is doing at the deployments they helped fund</li>
+          <li>Follow their returns and request payment</li>
+          <li>Earn from other financiers they invite, through a referral system</li>
+          <li>Browse deployments they haven't funded, and see which are open or closed for funding</li>
+        </ul>
+        <h4 class="page__subheading">How it was made</h4>
+        <ol class="page__list page__steps">
+          <li>The company sent me its monthly hostel reports as PDFs, which I used to work out what the app needed to show.</li>
+          <li>I made a low-fidelity wireframe in Figma and sent it to the founder for approval.</li>
+          <li>Once approved, I built an interactive, frontend-only prototype with Claude. The founder showed it to a potential financier and shared their feedback with me, and I used it to improve the design.</li>
+          <li>After the prototype was approved, I started turning it into the real app.</li>
+        </ol>
+        <p class="page__text">The app is still in progress. Sign-in is connected to the Django backend, and I update the design as the company refines what the app needs to do.</p>
+        <ul class="page__tags" aria-label="Tools">
+          <li>React</li>
+          <li>TypeScript</li>
+          <li>Vite</li>
+          <li>React Router</li>
+          <li>TanStack Query</li>
+          <li>Zustand</li>
+          <li>Tailwind CSS</li>
+          <li>PWA</li>
+          <li>ESLint</li>
+          <li>Netlify</li>
+          <li>Django (backend)</li>
+          <li>Figma</li>
+          <li>Claude</li>
+        </ul>
+      </article>
+
+      <article class="page__card">
+        <h3 class="page__heading">Internal dashboard</h3>
+        <p class="page__text">A dashboard for the team that shows data from the company's network platform API and its revenue API, and refreshes every 2 minutes. I'm building the frontend, and it's still in progress.</p>
+        <ul class="page__tags" aria-label="Tools">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </article>
+
+      <article class="page__card">
+        <h3 class="page__heading">Wi-Fi captive portal</h3>
+        <p class="page__text">The captive portal is the page customers see before they get online. I started from a template codebase from their network platform and customised it to match the design the company was already using in the platform's editor. Then I added:</p>
+        <ul class="page__list">
+          <li>A form with a voucher code field and a terms of service checkbox</li>
+          <li>A terms of service modal</li>
+          <li>A 30-second ad that shows 3 images for 10 seconds each</li>
+          <li>Google Analytics, and links to external websites</li>
+        </ul>
+      </article>
+
+      <article class="page__card">
+        <h3 class="page__heading">Landing pages</h3>
+        <p class="page__text">I built two landing pages. One followed a design the founder sent. I designed the other myself: I prepared the logo files that weren't available, chose the pictures and wrote the text. Neither is live on the company's domain yet.</p>
+      </article>
+
+      <article class="page__card">
+        <h3 class="page__heading">User web app prototype</h3>
+        <p class="page__text">An interactive design prototype, made with Claude, of a web app for Fronet's customers. It's based on their existing web app, with some new features added.</p>
+      </article>
+    </section>
+
+    <footer class="page__footer">
+      <p class="page__label">More</p>
+      <ul class="page__links">
+        <li><a href="the-league.html">The League</a></li>
+        <li><a href="fronet.html" aria-current="page">Fronet Wireless</a></li>
+        <li><a href="ndara.html">Ndara.ai</a></li>
+        <li><a href="zorevia.html">Zorevia</a></li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
+    </footer>
+
+  </main>
+
+</body>
+</html>
