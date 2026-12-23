@@ -414,7 +414,7 @@ a:focus-visible {
 
 @media print {
   @page {
-    margin: 16mm 14mm;
+    margin: 12mm 10mm;
   }
 
   body {
