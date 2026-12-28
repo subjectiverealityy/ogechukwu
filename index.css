@@ -1078,6 +1078,15 @@ img, video {
   margin-top: -3px;
 }
 
+/* the main tools used in the role, under the dates */
+.experience__stack {
+  margin-top: 6px;
+  color: #d4d6dc;
+  font-size: 0.85rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
 /* what was built and with which tools */
 .experience__summary {
   margin-top: 8px;
