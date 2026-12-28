@@ -67,8 +67,14 @@
           </a>
         </div>
         <p class="intro__email">oge.o.onuora@gmail.com</p>
-        <!-- same CV link as the Resume/CV section -->
+        <!-- previous Resume/CV button: opened the Google Drive PDF (same link as the Resume/CV section)
         <a href="https://drive.google.com/file/d/1Fon8KzA-2idErz5cOOOawFX2eZeuwMsk/view?usp=sharing" class="intro__button--primary" target="_blank" rel="noopener noreferrer">
+          <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+          Resume/CV
+        </a>
+        -->
+        <!-- opens the CV PDF exported from cv.html -->
+        <a href="Ogechukwu-Onuora-CV.pdf" class="intro__button--primary" target="_blank" rel="noopener">
           <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
           Resume/CV
         </a>
@@ -168,7 +174,7 @@
             <div class="experience__heading">
               <img class="work__logo" src="https://res.cloudinary.com/dp1eobk1g/image/upload/v1792863062/zorevia2_xuvefq.png" alt="" loading="lazy" draggable="false">
               <div class="education__item">
-                <h3 class="media__title">Founding Mobile App Designer, Website Developer</h3>
+                <h3 class="media__title">Founding Mobile App Designer</h3>
                 <p class="media__paragraph">
                   <!-- company name linked to https://zorevia.net/ (restore: <a href="https://zorevia.net/" target="_blank" rel="noopener noreferrer">...</a> with the external-link icon, see commit e4939f9) -->
                   Zorevia - Ed-tech mobile app
@@ -176,7 +182,8 @@
                 <!-- company location: Lagos, Nigeria (was: Remote, Contract - Lagos, Nigeria) -->
                 <p class="experience__location">Remote, Contract</p>
                 <p class="experience__dates">Apr 2026 - May 2026</p>
-                <p class="experience__stack">Figma, HTML, CSS</p>
+                <!-- stack was: Figma, HTML, CSS (HTML and CSS from the waitlist landing page) -->
+                <p class="experience__stack">Figma</p>
                 <!-- longer version: <p class="experience__summary">Designed 31 Figma screens around the concept of mastery learning for a mobile app that would have helped students prepare for JAMB exams (Nigeria's university entrance exams), following the branding team's style guide and using reusable components and styles. Topics were ranked by how often they appeared in recent exams, students could only do assessments for 3 new topics at a time to prevent overload, and they could study with an AI assistant. Designed and built the landing page in HTML, CSS and JavaScript.</p> -->
                 <!-- short version: <p class="experience__summary">Designed 31 Figma screens around the concept of mastery learning for a JAMB (Nigeria's university entrance exams) prep app: topics ranked by how often they appear in exams, with only 3 new topics at a time. Also designed and built the waitlist landing page.</p> -->
               </div>
@@ -501,10 +508,10 @@
   <!-- announces "Email address copied" to screen readers -->
   <p class="visually-hidden" role="status" data-copy-status></p>
 
-  <!-- skillset modal, opens at /skills -->
+  <!-- skills modal, opens at /skills -->
   <dialog id="skills-modal" class="modal" aria-labelledby="skills-modal-title">
     <div class="modal__header">
-      <h2 id="skills-modal-title" class="modal__title">Skillset</h2>
+      <h2 id="skills-modal-title" class="modal__title">Skills</h2>
       <button type="button" class="modal__close" id="skills-modal-close" aria-label="Close">
         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
       </button>
@@ -516,7 +523,7 @@
       </div>
       <div class="modal__group">
         <h3 class="modal__label">Frameworks and Libraries</h3>
-        <p class="modal__paragraph">React (with Vite), Next.js, Tailwind CSS, Redux Toolkit, Zustand, React Router, MUI, shadcn/ui</p>
+        <p class="modal__paragraph">React, Next.js, Tailwind CSS, RTK Query, Zustand, React Router</p>
       </div>
       <div class="modal__group">
         <h3 class="modal__label">Design Tools</h3>

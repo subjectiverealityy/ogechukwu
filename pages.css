@@ -361,6 +361,11 @@ a:focus-visible {
   margin-top: 18px;
 }
 
+/* the work type line sits tight under the title and dates */
+.cv__job-top + .page__meta {
+  margin-top: -6px;
+}
+
 .cv__job-top {
   display: flex;
   flex-wrap: wrap;
@@ -372,6 +377,24 @@ a:focus-visible {
   color: #a1a1aa;
   font-size: 0.95rem;
   white-space: nowrap;
+}
+
+/* education and certificate lines: text on the left, date on the right like the job dates */
+.cv__dated-list {
+  max-width: none;
+}
+
+.cv__dated {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 2px 16px;
+}
+
+/* the text shrinks beside the date on wide screens; below about 24rem the date moves under it */
+.cv__dated > span:first-child {
+  flex: 1 1 24rem;
 }
 
 .cv__skills {
@@ -475,6 +498,10 @@ a:focus-visible {
      but its title and location stay with its first bullet */
   .cv__job {
     gap: 4px;
+  }
+
+  .cv__job-top + .page__meta {
+    margin-top: -3px;
   }
 
   .page__label, .cv__job-top, .cv__job .page__meta {
