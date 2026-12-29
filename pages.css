@@ -411,6 +411,12 @@ a:focus-visible {
   font-weight: 500;
 }
 
+/* certificate names: same weight and colour as the skills labels */
+.cv__name {
+  color: #f3f4f6;
+  font-weight: 500;
+}
+
 @media (max-width: 560px) {
   .page__title {
     font-size: 1.75rem;
@@ -461,7 +467,7 @@ a:focus-visible {
     break-inside: auto;
   }
 
-  .page__title, .page__heading, .page__subheading, .cv__skills dt {
+  .page__title, .page__heading, .page__subheading, .cv__skills dt, .cv__name {
     color: #000000;
   }
 
@@ -502,6 +508,11 @@ a:focus-visible {
 
   .cv__job-top + .page__meta {
     margin-top: -3px;
+  }
+
+  /* a prototype URL moves to the next line whole instead of breaking at a hyphen */
+  .cv__url {
+    white-space: nowrap;
   }
 
   .page__label, .cv__job-top, .cv__job .page__meta {
