@@ -417,8 +417,24 @@ img, video {
   margin-top: -6px;
 }
 
+/* was 80px; the fun fact footer now adds the space at the bottom of the page */
 .section__wrapper--last {
-  padding-bottom: 80px;
+  padding-bottom: 32px; /* + the footer's 2rem = 64px, the same as between sections */
+}
+
+/* fun fact at the very bottom of the page */
+.site__footer {
+  padding: 2rem 1.5rem 3rem;
+  text-align: center;
+  font-size: 0.85rem; /* same as the role location, dates and stack in the work cards */
+  color: #a1a1aa; /* the site's muted grey, same as the nav links */
+  font-style: italic;
+}
+
+/* the paragraph takes the footer's size and colour; its link keeps the site's link style */
+.site__footer .site__fact {
+  color: inherit;
+  font-size: inherit;
 }
 
 .section__title {
