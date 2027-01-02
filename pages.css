@@ -357,6 +357,17 @@ a:focus-visible {
   gap: 8px;
 }
 
+/* entry titles (jobs, leadership, education): a step smaller than the line under the name */
+.cv__job .page__heading {
+  font-size: 1.1rem; /* was 1.15rem, then 1.05rem */
+}
+
+/* prototype URLs: regular weight and italic, so only the app name is bold */
+.cv__url {
+  font-weight: 400;
+  font-style: italic;
+}
+
 .cv__job + .cv__job {
   margin-top: 18px;
 }
@@ -479,6 +490,10 @@ a:focus-visible {
     font-size: 12pt;
   }
 
+  .cv__job .page__heading {
+    font-size: 11.5pt; /* was 12pt, then 11pt */
+  }
+
   .page__label {
     color: #444444;
     border-bottom: 1px solid #cccccc;
@@ -498,6 +513,11 @@ a:focus-visible {
 
   .page__meta, .cv__dates, .page__text--quiet {
     color: #444444;
+  }
+
+  /* the grey lines and dates match the 10pt body text instead of sitting above it (9.5pt also tried) */
+  .page__meta, .cv__dates {
+    font-size: 10pt;
   }
 
   /* a job can carry over to the next page between bullets,
